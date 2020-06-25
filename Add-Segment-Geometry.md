@@ -1,4 +1,4 @@
-[Algorithms](Algorithms) > [Graph Data](Graph-Data-Algorithms) > `Graphium:AddSegmentGeometry`
+[Algorithms](Algorithms) > [Graph Data](Algorithm-Group-Graph-Data) > `Graphium:AddSegmentGeometry`
 
 This algorithm adds way segment geometries to a vector dataset that does not have a geometry yet.
 
