@@ -17,7 +17,7 @@ These algorithms are available:
   * [Update Segment Geometry](Update-Segment-Geometry)
   * [Download Graph Version](Download-Graph-Version)
 * Utilities
-  * [Map Matcher](Map Matcher)
+  * [Map Matcher](Map-Matcher)
   * [GPX to JSON converter](GPX-to-JSON-converter)
   * [Routing](Algorithms/Utilities/Routing)
 
