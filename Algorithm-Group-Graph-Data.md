@@ -1,4 +1,4 @@
-[Algorithms](Algorithms) > [Graph Data](Graph-Data-Algorithms)
+[Algorithms](Algorithms) > [Graph Data](Algorithm-Group-Graph-Data)
 
 These algorithms are available in the group Graph Data:
 
