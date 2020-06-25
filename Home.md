@@ -1,4 +1,4 @@
-# QGIS plugin Graphium ![GraphiumQGIS](uploads/42e625043db0dd6183d8ea1d3967a4d5/GraphiumQGIS.png)
+# QGIS plugin Graphium
 
 This is a QGIS extension for the road network management tool Graphium. Graphium is available at Github: https://github.com/graphium-project.
 
