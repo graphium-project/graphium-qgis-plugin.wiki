@@ -1,4 +1,4 @@
-[Algorithms](Algorithms) > [Graph Data](Graph-Data-Algorithms) > `Graphium:DownloadGraphVersion`
+[Algorithms](Algorithms) > [Graph Data](Algorithm-Group-Graph-Data) > `Graphium:DownloadGraphVersion`
 
 This algorithms downloads the whole graph version dataset.
 
