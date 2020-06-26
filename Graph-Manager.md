@@ -1,6 +1,6 @@
 # Connection Editor
 
-[More information](Graph Manager/Connection Editor)
+[More information](Connection-Editor)
 
 # Graphs and Versions
 
