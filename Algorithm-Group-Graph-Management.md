@@ -1,6 +1,7 @@
-Graph Management Algorithms
+[Algorithms](Algorithms) > [Graph Data](Algorithm-Group-Graph-Management)
 
-* Graph Management
+These algorithms are available in the group Graph Management:
+
   * [Add Graph Version](Add-Graph-Version)
   * [Activate Graph Version](Activate-Graph-Version)
   * [GIP 2 Graphium Converter](Gip-2-Graphium-Converter)
