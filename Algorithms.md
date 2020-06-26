@@ -5,13 +5,13 @@ Performing graph management tasks or queries is done via QGIS algorithms within 
 These algorithms are available:
 
 * Graph Management
-  * [Gip 2 Graphium Converter](Gip-2-Graphium-Converter)
-  * [OSM 2 Graphium Converter](OSM-2-Graphium-Converter)
   * [Add Graph Version](Add-Graph-Version)
   * [Activate Graph Version](Activate-Graph-Version)
-  * [Update Graph Version Attribute](Update-Graph-Version-Attribute)
+  * [GIP 2 Graphium Converter](Gip-2-Graphium-Converter)
+  * [OSM 2 Graphium Converter](OSM-2-Graphium-Converter)
   * [Remove Graph Version](Remove-Graph-Version)
   * [Set Default Graph Version](Set-Default-Graph-Version)
+  * [Update Graph Version Attribute](Update-Graph-Version-Attribute)
 * Graph Data
   * [Add Segment Geometry](Add-Segment-Geometry)
   * [Download Graph Version](Download-Graph-Version)
