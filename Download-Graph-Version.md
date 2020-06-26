@@ -14,5 +14,5 @@ This algorithms downloads the whole graph version dataset.
 
 # Output
 
-- SEGMENTS
+- SEGMENTS: vector layer with segments
 - NUMBER_OF_SEGMENTS
