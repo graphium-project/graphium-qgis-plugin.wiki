@@ -11,7 +11,7 @@ Features of this plugin include:
 
 The plugin consists of two main components. All features and algorithms are described at the linked pages.
 
-- [Graph Manager](Graph Manager) to manage Graphium server connections and graphs
+- [Graph Manager](Graph-Manager) to manage Graphium server connections and graphs
 - [Algorithms](Algorithms) to perform tasks and queries on the Graphium server
 
 # Installation
