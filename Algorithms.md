@@ -5,8 +5,8 @@ Performing graph management tasks or queries is done via QGIS algorithms within 
 These algorithms are available:
 
 * Graph Management
-  * [Add Graph Version](Add-Graph-Version)
   * [Activate Graph Version](Activate-Graph-Version)
+  * [Add Graph Version](Add-Graph-Version)
   * [GIP 2 Graphium Converter](Gip-2-Graphium-Converter)
   * [OSM 2 Graphium Converter](OSM-2-Graphium-Converter)
   * [Remove Graph Version](Remove-Graph-Version)
