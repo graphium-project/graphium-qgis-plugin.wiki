@@ -10,7 +10,7 @@ This algorithms downloads the whole graph version dataset.
 | GRAPH_NAME * | Graph name |  |
 | GRAPH_VERSION * | Graph version |  |
 
-(*) By default, these parameters are set to the selected default graph version (see [Graph Manager](Graph Manager#default-graph-version)).
+(*) By default, these parameters are set to the selected default graph version (see [Graph Manager](Graph-Manager#default-graph-version)).
 
 # Output
 
