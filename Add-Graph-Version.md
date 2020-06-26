@@ -19,3 +19,4 @@ New graph version will be uploaded to the Graphium Server
 
 # Output
 
+* OUTPUT_STATE
