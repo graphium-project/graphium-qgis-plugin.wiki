@@ -11,7 +11,7 @@ This algorithm removes a graph version from the Graphium server. Its state will 
 | GRAPH_VERSION * | Graph version |  |
 | KEEP_METADATA | Keep metadata | If true, the graph metadata will be visible in the graph version list with state 'DELETED' (default True) |
 
-(*) By default, these parameters are set to the selected default graph version (see [Graph Manager](Graph Manager#default-graph-version)).
+(*) By default, these parameters are set to the selected default graph version (see [Graph Manager](Graph-Manager#default-graph-version)).
 
 # Output
 
