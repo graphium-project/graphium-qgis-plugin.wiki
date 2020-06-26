@@ -17,6 +17,7 @@ This algorithm is used to convert a GIP.at graph file into Graphium JSON format.
 | KEEP_DOWNLOADED_FILE | Keep downloaded file | If true, graph OSM/PBF file will not be deleted (default True) |
 | FORCE_DOWNLOAD | Force download | If true, a new OSM/PBF file will be downloaded even if has been downloaded before |
 | KEEP_CONVERTED_FILE | Keep converted file | If true, graph JSON file will not be deleted (default True) |
+| OVERRIDE_IF_EXISTS | Override graph version if it exists on server | Default True |
 | OUTPUT_DIRECTORY | Output directory | Directory where the graph file will be written |
 
 (*) By default, these parameters are set to the selected default graph version (see [Graph Manager](Graph Manager#default-graph-version)).
