@@ -16,4 +16,4 @@ This algorithm is used to update a metadata attribute (e.g. valid_from) of the g
 
 # Output
 
-- OUTPUT_STATE: New value
+- OUTPUT_NEW_VALUE: New value
