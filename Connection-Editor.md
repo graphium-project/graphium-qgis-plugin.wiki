@@ -1,4 +1,4 @@
-[Wiki Home](Home) > [Graph Manager](Graph Manager) > Connection Editor
+[Wiki Home](Home) > [Graph Manager](Graph-Manager) > Connection Editor
 
 The following settings can be set in the connection editor:
 
