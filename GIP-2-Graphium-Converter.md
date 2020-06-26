@@ -20,7 +20,7 @@ This algorithm is used to convert a GIP.at graph file into Graphium JSON format.
 | OVERRIDE_IF_EXISTS | Override graph version if it exists on server | Default True |
 | OUTPUT_DIRECTORY | Output directory | Directory where the graph file will be written |
 
-(*) By default, these parameters are set to the selected default graph version (see [Graph Manager](Graph Manager#default-graph-version)).
+(*) By default, these parameters are set to the selected default graph version (see [Graph Manager](Graph-Manager#default-graph-version)).
 
 # Output
 
