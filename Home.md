@@ -30,3 +30,5 @@ After installing the plugin, the tools can be accessed through several options:
 - Graphium toolbar (marked red in the figure)
 - Via Plugins menu
 - Via Processing framework (see [Algorithms](Algorithms))
+
+![Installation](https://github.com/graphium-project/graphium-qgis-plugin/tree/master/screenshots/installation.png)
