@@ -1,7 +1,3 @@
-
-![Graph Manager 1](https://github.com/graphium-project/graphium-qgis-plugin/blob/master/screenshots/graph_manager_1.png)
-![Graph Manager 2](https://github.com/graphium-project/graphium-qgis-plugin/blob/master/screenshots/graph_manager_2.png)
-
 # Connections
 
 The connections to Graphium servers are managed in the connections section at the top of the Graph Manager. You can connect to a server to manage the road network graphs, create new connections and edit or delete existing ones.
@@ -11,6 +7,8 @@ The connections to Graphium servers are managed in the connections section at th
 # Graphs and Versions
 
 After connecting to a Graphium server, the graph names are listed in the table. You can view the graph versions of the selected graph name using the button 'Manage selected graph name' or by double-clicking the respective graph name in the table. New graph names can be added using the button 'Add...'.
+
+![Graph Manager 1](https://github.com/graphium-project/graphium-qgis-plugin/blob/master/screenshots/graph_manager_1.png)
 
 Graph versions are listed in another table. It contains the following attributes:
 
@@ -22,6 +20,8 @@ Graph versions are listed in another table. It contains the following attributes
 - Valid to: End timestamp of the validity time period of the graph version
 
 The attributes "Valid from" and "Valid to" can be edited. Double click the value in order to edit the value. Use this feature with care.
+
+![Graph Manager 2](https://github.com/graphium-project/graphium-qgis-plugin/blob/master/screenshots/graph_manager_2.png)
 
 # Default graph version
 
