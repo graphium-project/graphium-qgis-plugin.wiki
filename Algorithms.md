@@ -15,6 +15,7 @@ These algorithms are available:
 * Graph Data
   * [Add Segment Geometry](Add-Segment-Geometry)
   * [Download Graph Version](Download-Graph-Version)
+  * [Update Segment Attribute](Update-Segment-Attribute)
   * [Update Segment Geometry](Update-Segment-Geometry)
 * Utilities
   * [GPX to JSON converter](GPX-to-JSON-converter)
