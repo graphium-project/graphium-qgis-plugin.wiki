@@ -31,4 +31,4 @@ After installing the plugin, the tools can be accessed through several options:
 - Via Plugins menu
 - Via Processing framework (see [Algorithms](Algorithms))
 
-![Installation](https://github.com/graphium-project/graphium-qgis-plugin/tree/master/screenshots/installation.png)
+![Installation](https://github.com/graphium-project/graphium-qgis-plugin/blob/master/screenshots/installation.png)
