@@ -1,10 +1,16 @@
+The Graph Manager consists of three sections:
+
+* Connections
+* Graph management
+* Default server and graph
+
 # Connections
 
 The connections to Graphium servers are managed in the connections section at the top of the Graph Manager. You can connect to a server to manage the road network graphs, create new connections and edit or delete existing ones.
 
 [More information](Connection-Editor)
 
-# Graphs and Versions
+# Graph management
 
 After connecting to a Graphium server, the graph names are listed in the table. You can view the graph versions of the selected graph name using the button 'Manage selected graph name' or by double-clicking the respective graph name in the table. New graph names can be added using the button 'Add...'.
 
@@ -23,6 +29,6 @@ The attributes "Valid from" and "Valid to" can be edited. Double click the value
 
 ![Graph Manager 2](https://github.com/graphium-project/graphium-qgis-plugin/blob/master/screenshots/graph_manager_2.png)
 
-# Default graph version
+# Default server and graph
 
 You can set a default server, graph name and graph version. This setting is used to auto-fill the respective parameter inputs at the algorithms. To change the default graph version, connect to the Graphium server in the Graph Manager, select the graph name in the dropdown and the graph version in the table and press the "Set as default" button.
