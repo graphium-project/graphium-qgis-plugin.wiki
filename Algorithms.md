@@ -30,6 +30,6 @@ The algorithms are used for graph management tasks or graph queries. They can be
 - **QGIS locator** (input at the bottom left, Ctrl + K; highlighted in blue in figure): Type the name of the algorithm and hit Enter to start a algorithm.
 - **Graph manager** (highlighted in green in figure): Some algorithms like adding, activating or removing a graph version can be initiated via buttons at the graph manager.
 
-![Installation](https://github.com/graphium-project/graphium-qgis-plugin/blob/master/screenshots/algorithms.png)
+![Algorithms](https://github.com/graphium-project/graphium-qgis-plugin/blob/master/screenshots/algorithms.png)
 
 Other usage options include (1) the graphical modeler where several algorithm are combined to a processing model and (2) batch processing where one algorithm is executed for multiple datasets. More details about the QGIS processing framework are available [here](https://docs.qgis.org/3.10/en/docs/user_manual/processing/intro.html).
