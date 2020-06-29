@@ -8,4 +8,4 @@ The following settings can be set in the connection editor:
 
 The 'Test connection' allows to check if the connection is valid.
 
-![connection_editor](uploads/51806ff3dc2d74e059abcf134ebb597a/connection_editor.png)
+![connection_editor](https://github.com/graphium-project/graphium-qgis-plugin/blob/master/icons/connection_editor.png)
