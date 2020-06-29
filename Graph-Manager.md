@@ -1,3 +1,5 @@
+[Wiki Home](Home) > [Graph Manager](Graph-Manager)
+
 The Graph Manager consists of three sections:
 
 * Connections
