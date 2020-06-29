@@ -6,9 +6,7 @@ The Graph Manager consists of three sections:
 
 # Connections
 
-The connections to Graphium servers are managed in the connections section at the top of the Graph Manager. You can connect to a server to manage the road network graphs, create new connections and edit or delete existing ones.
-
-[More information](Connection-Editor)
+The connections to Graphium servers are managed in the connections section at the top of the Graph Manager. You can connect to a server to manage the road network graphs, create new connections and edit or delete existing ones. New or edited connections are set in the Connection Editor. More information about the editor is available [here](Connection-Editor).
 
 # Graph management
 
