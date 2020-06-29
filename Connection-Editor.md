@@ -3,8 +3,7 @@
 The following settings can be set in the connection editor:
 
 - Name of the Graphium Server
-- Type of the Graphium Server (Postgres oder Neo4j)
-- URL to the Graphium Server, built from host, port and base-url (simple or advanced mode)
+- URL to the Graphium Server
 
 The 'Test connection' allows to check if the connection is valid.
 
