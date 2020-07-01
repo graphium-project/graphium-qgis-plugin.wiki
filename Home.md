@@ -20,7 +20,7 @@ The plugin is compatible with QGIS versions 3.10 or higher.
 
 Follow these steps to install the plugin via Plugin Manager.
 
-- Find the latest version in the 'Releases' section of this repository and download the "GraphiumQGIS_v*.*.zip" file
+- Find the latest version in the 'Releases' section of this repository and download the "GraphiumQGIS_v*.zip" file
 - Via Menu: 'Plugins' > 'Manage and Install Plugins...'
 - Navigate to 'Install from ZIP'
 - Select ZIP file and click 'Install Plugin'
