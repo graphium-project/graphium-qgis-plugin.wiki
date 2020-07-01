@@ -16,7 +16,7 @@ The plugin consists of two main components. All features and algorithms are desc
 
 # Installation
 
-Plugin is compatible with all QGIS versions from 3.10.
+The plugin is compatible with QGIS versions 3.10 or higher.
 
 Follow these steps to install the plugin via Plugin Manager.
 
