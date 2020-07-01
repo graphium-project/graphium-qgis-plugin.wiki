@@ -20,7 +20,7 @@ Plugin is compatible with all QGIS versions from 3.10.
 
 Follow these steps to install the plugin via Plugin Manager.
 
-- Find the latest version in the 'Releases' page on this website
+- Find the latest version in the 'Releases' section of this repository
 - Via Menu: 'Plugins' > 'Manage and Install Plugins...'
 - Navigate to 'Install from ZIP'
 - Select ZIP file and click 'Install Plugin'
