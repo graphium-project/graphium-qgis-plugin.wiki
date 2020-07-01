@@ -18,7 +18,7 @@ The plugin consists of two main components. All features and algorithms are desc
 
 Plugin is compatible with all QGIS versions from 3.10.
 
-Follow the following steps to install the plugin via Plugin Manager.
+Follow these steps to install the plugin via Plugin Manager.
 
 - Find the latest version in the 'Releases' page on this website
 - Via Menu: 'Plugins' > 'Manage and Install Plugins...'
